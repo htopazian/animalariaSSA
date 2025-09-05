@@ -1,0 +1,250 @@
+﻿country,ISO2,ISO2mod,ISO3,numeric
+Afghanistan,AF,AF,AFG,4
+Albania,AL,AL,ALB,8
+Algeria,DZ,DZ,DZA,12
+American Samoa,AS,AS,ASM,16
+Andorra,AD,AD,AND,20
+Angola,AO,AO,AGO,24
+Anguilla,AI,AI,AIA,660
+Antarctica,AQ,AQ,ATA,10
+Antigua and Barbuda,AG,AG,ATG,28
+Argentina,AR,AR,ARG,32
+Armenia,AM,AM,ARM,51
+Aruba,AW,AW,ABW,533
+Australia,AU,AU,AUS,36
+Austria,AT,AT,AUT,40
+Azerbaijan,AZ,AZ,AZE,31
+Bahamas (the),BS,BS,BHS,44
+Bahrain,BH,BH,BHR,48
+Bangladesh,BD,BD,BGD,50
+Barbados,BB,BB,BRB,52
+Belarus,BY,BY,BLR,112
+Belgium,BE,BE,BEL,56
+Belize,BZ,BZ,BLZ,84
+Benin,BJ,BJ,BEN,204
+Bermuda,BM,BM,BMU,60
+Bhutan,BT,BT,BTN,64
+Bolivia (Plurinational State of),BO,BO,BOL,68
+"Bonaire, Sint Eustatius and Saba",BQ,BQ,BES,535
+Bosnia and Herzegovina,BA,BA,BIH,70
+Botswana,BW,BW,BWA,72
+Bouvet Island,BV,BV,BVT,74
+Brazil,BR,BR,BRA,76
+British Indian Ocean Territory (the),IO,IO,IOT,86
+Brunei Darussalam,BN,BN,BRN,96
+Bulgaria,BG,BG,BGR,100
+Burkina Faso,BF,BF,BFA,854
+Burundi,BI,BU,BDI,108
+Cabo Verde,CV,CV,CPV,132
+Cambodia,KH,KH,KHM,116
+Cameroon,CM,CM,CMR,120
+Canada,CA,CA,CAN,124
+Cayman Islands (the),KY,KY,CYM,136
+Central African Republic (the),CF,CF,CAF,140
+Chad,TD,TD,TCD,148
+Chile,CL,CL,CHL,152
+China,CN,CN,CHN,156
+Christmas Island,CX,CX,CXR,162
+Cocos (Keeling) Islands (the),CC,CC,CCK,166
+Colombia,CO,CO,COL,170
+Comoros (the),KM,KM,COM,174
+Congo (the Democratic Republic of the),CD,CD,COD,180
+Congo (the),CG,CG,COG,178
+Cook Islands (the),CK,CK,COK,184
+Costa Rica,CR,CR,CRI,188
+Croatia,HR,HR,HRV,191
+Cuba,CU,CU,CUB,192
+Curaçao,CW,CW,CUW,531
+Cyprus,CY,CY,CYP,196
+Czechia,CZ,CZ,CZE,203
+Côte d'Ivoire,CI,CI,CIV,384
+Denmark,DK,DK,DNK,208
+Djibouti,DJ,DJ,DJI,262
+Dominica,DM,DM,DMA,212
+Dominican Republic (the),DO,DO,DOM,214
+Ecuador,EC,EC,ECU,218
+Egypt,EG,EG,EGY,818
+El Salvador,SV,SV,SLV,222
+Equatorial Guinea,GQ,GQ,GNQ,226
+Eritrea,ER,ER,ERI,232
+Estonia,EE,EE,EST,233
+Eswatini,SZ,SZ,SWZ,748
+Ethiopia,ET,ET,ETH,231
+Falkland Islands (the) [Malvinas],FK,FK,FLK,238
+Faroe Islands (the),FO,FO,FRO,234
+Fiji,FJ,FJ,FJI,242
+Finland,FI,FI,FIN,246
+France,FR,FR,FRA,250
+French Guiana,GF,GF,GUF,254
+French Polynesia,PF,PF,PYF,258
+French Southern Territories (the),TF,TF,ATF,260
+Gabon,GA,GA,GAB,266
+Gambia (the),GM,GM,GMB,270
+Georgia,GE,GE,GEO,268
+Germany,DE,DE,DEU,276
+Ghana,GH,GH,GHA,288
+Gibraltar,GI,GI,GIB,292
+Greece,GR,GR,GRC,300
+Greenland,GL,GL,GRL,304
+Grenada,GD,GD,GRD,308
+Guadeloupe,GP,GP,GLP,312
+Guam,GU,GU,GUM,316
+Guatemala,GT,GT,GTM,320
+Guernsey,GG,GG,GGY,831
+Guinea,GN,GN,GIN,324
+Guinea-Bissau,GW,GW,GNB,624
+Guyana,GY,GY,GUY,328
+Haiti,HT,HT,HTI,332
+Heard Island and McDonald Islands,HM,HM,HMD,334
+Holy See (the),VA,VA,VAT,336
+Honduras,HN,HN,HND,340
+Hong Kong,HK,HK,HKG,344
+Hungary,HU,HU,HUN,348
+Iceland,IS,IS,ISL,352
+India,IN,IN,IND,356
+Indonesia,ID,ID,IDN,360
+Iran (Islamic Republic of),IR,IR,IRN,364
+Iraq,IQ,IQ,IRQ,368
+Ireland,IE,IE,IRL,372
+Isle of Man,IM,IM,IMN,833
+Israel,IL,IL,ISR,376
+Italy,IT,IT,ITA,380
+Jamaica,JM,JM,JAM,388
+Japan,JP,JP,JPN,392
+Jersey,JE,JE,JEY,832
+Jordan,JO,JO,JOR,400
+Kazakhstan,KZ,KZ,KAZ,398
+Kenya,KE,KE,KEN,404
+Kiribati,KI,KI,KIR,296
+Korea (the Democratic People's Republic of),KP,KP,PRK,408
+Korea (the Republic of),KR,KR,KOR,410
+Kuwait,KW,KW,KWT,414
+Kyrgyzstan,KG,KG,KGZ,417
+Lao People's Democratic Republic (the),LA,LA,LAO,418
+Latvia,LV,LV,LVA,428
+Lebanon,LB,LB,LBN,422
+Lesotho,LS,LS,LSO,426
+Liberia,LR,LB,LBR,430
+Libya,LY,LY,LBY,434
+Liechtenstein,LI,LI,LIE,438
+Lithuania,LT,LT,LTU,440
+Luxembourg,LU,LU,LUX,442
+Macao,MO,MO,MAC,446
+Madagascar,MG,MD,MDG,450
+Malawi,MW,MW,MWI,454
+Malaysia,MY,MY,MYS,458
+Maldives,MV,MV,MDV,462
+Mali,ML,ML,MLI,466
+Malta,MT,MT,MLT,470
+Marshall Islands (the),MH,MH,MHL,584
+Martinique,MQ,MQ,MTQ,474
+Mauritania,MR,MR,MRT,478
+Mauritius,MU,MU,MUS,480
+Mayotte,YT,YT,MYT,175
+Mexico,MX,MX,MEX,484
+Micronesia (Federated States of),FM,FM,FSM,583
+Moldova (the Republic of),MD,MD,MDA,498
+Monaco,MC,MC,MCO,492
+Mongolia,MN,MN,MNG,496
+Montenegro,ME,ME,MNE,499
+Montserrat,MS,MS,MSR,500
+Morocco,MA,MA,MAR,504
+Mozambique,MZ,MZ,MOZ,508
+Myanmar,MM,MM,MMR,104
+Namibia,NA,NA,NAM,516
+Nauru,NR,NR,NRU,520
+Nepal,NP,NP,NPL,524
+Netherlands (the),NL,NL,NLD,528
+New Caledonia,NC,NC,NCL,540
+New Zealand,NZ,NZ,NZL,554
+Nicaragua,NI,NI,NIC,558
+Niger (the),NE,NI,NER,562
+Nigeria,NG,NG,NGA,566
+Niue,NU,NU,NIU,570
+Norfolk Island,NF,NF,NFK,574
+North Macedonia,MK,MK,MKD,807
+Northern Mariana Islands (the),MP,MP,MNP,580
+Norway,NO,NO,NOR,578
+Oman,OM,OM,OMN,512
+Pakistan,PK,PK,PAK,586
+Palau,PW,PW,PLW,585
+"Palestine, State of",PS,PS,PSE,275
+Panama,PA,PA,PAN,591
+Papua New Guinea,PG,PG,PNG,598
+Paraguay,PY,PY,PRY,600
+Peru,PE,PE,PER,604
+Philippines (the),PH,PH,PHL,608
+Pitcairn,PN,PN,PCN,612
+Poland,PL,PL,POL,616
+Portugal,PT,PT,PRT,620
+Puerto Rico,PR,PR,PRI,630
+Qatar,QA,QA,QAT,634
+Romania,RO,RO,ROU,642
+Russian Federation (the),RU,RU,RUS,643
+Rwanda,RW,RW,RWA,646
+Réunion,RE,RE,REU,638
+Saint Barthélemy,BL,BL,BLM,652
+"Saint Helena, Ascension and Tristan da Cunha",SH,SH,SHN,654
+Saint Kitts and Nevis,KN,KN,KNA,659
+Saint Lucia,LC,LC,LCA,662
+Saint Martin (French part),MF,MF,MAF,663
+Saint Pierre and Miquelon,PM,PM,SPM,666
+Saint Vincent and the Grenadines,VC,VC,VCT,670
+Samoa,WS,WS,WSM,882
+San Marino,SM,SM,SMR,674
+Sao Tome and Principe,ST,ST,STP,678
+Saudi Arabia,SA,SA,SAU,682
+Senegal,SN,SN,SEN,686
+Serbia,RS,RS,SRB,688
+Seychelles,SC,SC,SYC,690
+Sierra Leone,SL,SL,SLE,694
+Singapore,SG,SG,SGP,702
+Sint Maarten (Dutch part),SX,SX,SXM,534
+Slovakia,SK,SK,SVK,703
+Slovenia,SI,SI,SVN,705
+Solomon Islands,SB,SB,SLB,90
+Somalia,SO,SO,SOM,706
+South Africa,ZA,ZA,ZAF,710
+South Georgia and the South Sandwich Islands,GS,GS,SGS,239
+South Sudan,SS,SS,SSD,728
+Spain,ES,ES,ESP,724
+Sri Lanka,LK,LK,LKA,144
+Sudan (the),SD,SD,SDN,729
+Suriname,SR,SR,SUR,740
+Svalbard and Jan Mayen,SJ,SJ,SJM,744
+Sweden,SE,SE,SWE,752
+Switzerland,CH,CH,CHE,756
+Syrian Arab Republic (the),SY,SY,SYR,760
+Taiwan (Province of China),TW,TW,TWN,158
+Tajikistan,TJ,TJ,TJK,762
+"Tanzania, the United Republic of",TZ,TZ,TZA,834
+Thailand,TH,TH,THA,764
+Timor-Leste,TL,TL,TLS,626
+Togo,TG,TG,TGO,768
+Tokelau,TK,TK,TKL,772
+Tonga,TO,TO,TON,776
+Trinidad and Tobago,TT,TT,TTO,780
+Tunisia,TN,TN,TUN,788
+Turkmenistan,TM,TM,TKM,795
+Turks and Caicos Islands (the),TC,TC,TCA,796
+Tuvalu,TV,TV,TUV,798
+Türkiye,TR,TR,TUR,792
+Uganda,UG,UG,UGA,800
+Ukraine,UA,UA,UKR,804
+United Arab Emirates (the),AE,AE,ARE,784
+United Kingdom of Great Britain and Northern Ireland (the),GB,GB,GBR,826
+United States Minor Outlying Islands (the),UM,UM,UMI,581
+United States of America (the),US,US,USA,840
+Uruguay,UY,UY,URY,858
+Uzbekistan,UZ,UZ,UZB,860
+Vanuatu,VU,VU,VUT,548
+Venezuela (Bolivarian Republic of),VE,VE,VEN,862
+Viet Nam,VN,VN,VNM,704
+Virgin Islands (British),VG,VG,VGB,92
+Virgin Islands (U.S.),VI,VI,VIR,850
+Wallis and Futuna,WF,WF,WLF,876
+Western Sahara*,EH,EH,ESH,732
+Yemen,YE,YE,YEM,887
+Zambia,ZM,ZM,ZMB,894
+Zimbabwe,ZW,ZW,ZWE,716
+Åland Islands,AX,AX,ALA,248
